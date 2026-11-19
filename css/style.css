@@ -1,13 +1,13 @@
-#container {
+#container{
    display: grid;
    grid-template-columns: 25% 25% 25% 25%;
-   grid-template-rows: auto 1fr auto;
+   grid-template-rows: 8vh 10vh 5vh 20vh 20vh;
    grid-template-areas: 
    "hd hd hd hd"
-   "nv nv nv nv"
    "sh sh sh sh"
+   "nv nv nv nv"
+   "vd vd vd vd"
    "fo fo fo fo"  ;
-
 }
 
 
@@ -29,4 +29,8 @@ nav {
 footer {
     grid-area: fo;
     background-color: burlywood;
+}
+
+.video1 {
+    grid-area: vd;
 }
