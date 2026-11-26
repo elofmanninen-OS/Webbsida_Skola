@@ -1,12 +1,13 @@
 #container{
    display: grid;
    grid-template-columns: 25% 25% 25% 25%;
-   grid-template-rows: 8vh 10vh 5vh 20vh 20vh;
+   grid-template-rows: 8vh 10vh 5vh auto 20vh;
    grid-template-areas: 
    "hd hd hd hd"
    "sh sh sh sh"
    "nv nv nv nv"
    "vd vd vd vd"
+   
    "fo fo fo fo"  ;
 }
 
@@ -32,5 +33,20 @@ footer {
 }
 
 .video1 {
-    grid-area: vd;
+  grid-area: vd;
+  position: relative;
+  display: inline-block; 
+  width: 100%;
+
+}
+
+.video-rubrik {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  margin: 0;
+  z-index: 1;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
 }
