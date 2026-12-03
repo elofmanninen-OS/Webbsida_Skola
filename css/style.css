@@ -1,124 +1,183 @@
-* {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-}
+    * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+    }
 
-body {
-    background: rgb(27, 27, 27);
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-}
+    body {
+        background: rgb(27, 27, 27);
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
 
-#container {
-    display: grid;
-    grid-template-columns: 25% 25% 25% 25%;
-    grid-template-rows: 8vh 10vh 5vh auto auto 20vh;
-    grid-template-areas: 
-    "hd hd hd hd"
-    "sh sh sh sh"
-    "nv nv nv nv"
-    "vd vd vd vd"
-    "mn mn mn mn"
-    "fo fo fo fo";
-}
+    #container {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+        grid-template-areas: 
+        "hd hd hd hd"
+        "vd vd vd vd"
+        "mn mn mn mn"
+        "fo fo fo fo";
+    }
 
-header {
-    grid-area: hd;
-    background-color: green;
-}
+    #product-page {
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+        grid-template-rows: 8vh 8vh auto auto;
+        grid-template-areas: 
+        "hd hd hd hd"
+        ;
+        
+    }
 
-nav {
-    grid-area: nv;
-    background-color: blue;
-}
+    header {
+        grid-area: hd;
+        background-color: black;
+        
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        
+        padding: 5px 100px;
+        height: 85px;
+        color: white;
+    }
+    
+    .header-icons a {
+        color: white;
+        text-decoration: none   ;
+    }
 
-.subhead {
-    grid-area: sh;
-    background-color: beige;
-}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;  
+    }
+    .logo {
+        color: white;
+        font-size: 23px;
+        letter-spacing: 2px;
+    }
 
-.video1 {
-    grid-area: vd;
-    position: relative;
-    width: 100%;
-}
+    .header-logo {
+        width: 120pxpx;
+        height: 40px;
+        object-fit: contain;
+    }
 
-.video1 video {
-    width: 100%;
-    display: block;
-}
+    .cart {
+        color: white;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+  
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
 
-.video-rubrik {
-    position: absolute;
-    bottom: 40px;
-    left: 40px;
-    color: white;
-    font-size: 3rem;
-    font-weight: 800;
-    margin: 0;
-    z-index: 1;
-    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
-}
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 13px;
+        letter-spacing: 1px;
+        transition: 0.3s;
+    }
 
-main {
-    grid-area: mn;
-    padding: 40px 10px;
-}
+    nav a:hover {
+        color: white;
+    }
 
-.cards-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-}
+    .subhead {
+        grid-area: sh;
+        background-color: beige;
+    }
 
-.card {
-    background: white;
-    width: 270px;
-    margin: 10px;
-    border-radius: 15px;
-    transition: all 0.5s ease;
-}
+    .video1 {
+        grid-area: vd;
+        position: relative;
+        width: 100%;
+    }
 
-.card-image {
-    background-color: aqua;
-    height: 170px;
-    margin-bottom: 15px;
-    background-size: cover;
-    background-position: center;
-    border-radius: 15px 15px 0 0;
-}
+    .video1 video {
+        width: 100%;
+        display: block;
+    }
 
-.car-1 {
-    background-image: url(../img/car.png);   
-}
+    .video-rubrik {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        color: white;
+        font-size: 3rem;
+        font-weight: 800;
+        margin: 0;
+        z-index: 1;
+        text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+    }
 
-.card h2 {
-    padding: 0 10px;
-}
+    main {
+        grid-area: mn;
+        padding: 40px 10px;
+    }
 
-.card p {
-    padding: 10px;
-}
+    .cards-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
-.card a {
-    background-color: black;
-    color: white;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-}
+    .card {
+        background: white;
+        width: 270px;
+        margin: 10px;
+        border-radius: 15px;
+        transition: all 0.5s ease;
+    }
 
-.card:hover {
-    background-color: rgb(62, 62, 62);
-    color: white;
-    cursor: pointer;
-    transform: scale(1.03);
-}
+    .card-image {
+        background-color: aqua;
+        height: 170px;
+        margin-bottom: 15px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px 15px 0 0;
+    }
 
-footer {
-    grid-area: fo;
-    background-color: burlywood;
-}
+    .classic {
+        background-image: url(../img/car.png);   
+    }
+
+    .card h2 {
+        padding: 0 10px;
+    }
+
+    .card p {
+        padding: 10px;
+    }
+
+    .card a {
+        background-color: black;
+        color: white;
+        padding: 15px 20px;
+        text-align: center;
+        display: block;
+        margin: 20px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    .card:hover {
+        background-color: rgb(62, 62, 62);
+        color: white;
+        cursor: pointer;
+        transform: scale(1.03);
+    }
+
+    footer {
+        grid-area: fo;
+        background-color: burlywood;
+    }
+
+    
