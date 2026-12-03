@@ -1,16 +1,26 @@
-#container{
-   display: grid;
-   grid-template-columns: 25% 25% 25% 25%;
-   grid-template-rows: 8vh 10vh 5vh auto 20vh;
-   grid-template-areas: 
-   "hd hd hd hd"
-   "sh sh sh sh"
-   "nv nv nv nv"
-   "vd vd vd vd"
-   
-   "fo fo fo fo"  ;
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
 
+body {
+    background: rgb(27, 27, 27);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 8vh 10vh 5vh auto auto 20vh;
+    grid-template-areas: 
+    "hd hd hd hd"
+    "sh sh sh sh"
+    "nv nv nv nv"
+    "vd vd vd vd"
+    "mn mn mn mn"
+    "fo fo fo fo";
+}
 
 header {
     grid-area: hd;
@@ -27,26 +37,88 @@ nav {
     background-color: beige;
 }
 
-footer {
-    grid-area: fo;
-    background-color: burlywood;
+.video1 {
+    grid-area: vd;
+    position: relative;
+    width: 100%;
 }
 
-.video1 {
-  grid-area: vd;
-  position: relative;
-  display: inline-block; 
-  width: 100%;
-
+.video1 video {
+    width: 100%;
+    display: block;
 }
 
 .video-rubrik {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
-  margin: 0;
-  z-index: 1;
-  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0;
+    z-index: 1;
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+}
+
+main {
+    grid-area: mn;
+    padding: 40px 10px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    margin: 10px;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+}
+
+.card-image {
+    background-color: aqua;
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px 15px 0 0;
+}
+
+.car-1 {
+    background-image: url(../img/car.png);   
+}
+
+.card h2 {
+    padding: 0 10px;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.card a {
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    display: block;
+    margin: 20px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card:hover {
+    background-color: rgb(62, 62, 62);
+    color: white;
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+footer {
+    grid-area: fo;
+    background-color: burlywood;
 }
