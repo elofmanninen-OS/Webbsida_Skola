@@ -125,7 +125,7 @@
         font-weight: 800;
         margin: 0;
         z-index: 1;
-        text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+        text-shadow: 2px 4px 10px ;
     }
 
     main {
@@ -135,37 +135,52 @@
 
     .cards-container {
         display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
     }
 
     .card {
-        background: white;
-        width: 270px;
-        margin: 10px;
+        background: rgb(38, 38, 38);
+        color: white;
+        width: calc(100% - 200px);
+        max-width: 1400px;
         border-radius: 15px;
-        transition: all 0.5s ease;
+        border: 2px solid transparent;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        transition: 0.3s;
     }
-
-    .card-image {
-        background-color: aqua;
-        height: 170px;
-        margin-bottom: 15px;
-        background-size: cover;
-        background-position: center;
-        border-radius: 15px 15px 0 0;
-    }
-
-    .classic {
-        background-image: url(../img/car.png);   
-    }
-
     .card h2 {
-        padding: 0 10px;
+        padding-left: 40px;
     }
 
     .card p {
-        padding: 10px;
+        padding-left: 100px;
+    }
+
+    .card-image {
+        width: 300px;     
+        height: 180px;
+        background-color: rgb(50, 50, 50);
+        background-size: cover;
+        background-position: center;
+        flex-shrink: 0;
+        border-right: 3px solid rgba(91, 67, 170, 1); 
+    }
+
+
+    .mini {
+        background-image: url(../img/MINI.webp);
+    }
+
+    .classic {
+        background-image: url(../img/CLASSIC.avif);
+    }
+
+    .max {
+        background-image: url(..img/MAX.webp);
     }
 
     .card a {
@@ -180,9 +195,6 @@
     }
 
     .card:hover {
-        background-color: rgb(62, 62, 62);
-        color: white;
-        cursor: pointer;
         transform: scale(1.03);
     }
 
